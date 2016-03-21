@@ -1,5 +1,7 @@
 ## Hello, cc2git!
 
+This basic script will make commits for all the baselines made since 2015 started.
+
 ```groovy
 migrate {
     // The component/stream to get our baselines from

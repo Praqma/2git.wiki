@@ -1,9 +1,9 @@
-* [[cc2git|Home]]
+* **[[cc2git|Home]]**
   * [[Getting started|Getting started]]
 * **Examples**
   * [[Basic|Basic examples]]
   * [[Advanced|Advanced examples]]
-* Features
+* **Features**
   * Migration options
     * [[Git|Git options]]
     * [[ClearCase|ClearCase options]]

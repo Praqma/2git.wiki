@@ -23,9 +23,3 @@ This way you 'port' your baselines over to Git as commits.
 | Component 	|-> | Repository 	|
 | Stream    	|-> | Branch     	|
 | Baseline  	|-> | Commit      	|
-
-## Running the DSL
-
-Execute `Run.groovy` and supply your cc2git dsl script as its first parameter.
-
-ex.: `groovy Run.groovy myScript.groovy`

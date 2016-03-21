@@ -1,8 +1,7 @@
-# cc2git
-
-cc2git is a Groovy DSL used to migrate from ClearCase UCM to Git.
 
 ## Concept and workflow
+
+cc2git is a Groovy DSL used to migrate from ClearCase UCM to Git.
 
 cc2git allows you to select sets of baselines from component's streams and assign actions to them. 
 These actions can be anything but will most likely consist of Git commits, tags, etc.
@@ -24,3 +23,23 @@ This way you 'port' your baselines over to Git as commits.
 | Component 	|-> | Repository 	|
 | Stream    	|-> | Branch     	|
 | Baseline  	|-> | Commit      	|
+
+## Running the DSL
+
+Execute `Run.groovy` and supply your cc2git dsl script as its first parameter.
+
+ex.: `groovy Run.groovy myScript.groovy`
+
+### Arguments
+
+Both positional or named arguments can be passed into the script.
+
+`groovy Run.groovy myDslScript.groovy myArgument`
+```groovy
+println args[1] // myArgument
+```
+
+`groovy Run.groovy myDslScript.groovy foo="bar and baz"`
+```groovy
+println foo     // bar and baz
+```

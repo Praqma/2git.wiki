@@ -9,7 +9,7 @@ migrate {
                 filter {
                     // The criteria for selecting our baselines
                     criteria {
-                        afterDate 'dd-MM-yyy', '01-01-2015'    // since 2015
+                        afterDate 'dd-MM-yyy', '01-01-2015'
                     }
                     // The values to register for use in our actions
                     extractions {

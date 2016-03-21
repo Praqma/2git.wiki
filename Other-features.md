@@ -22,3 +22,19 @@ Useful for managing dependencies during your migration.
 ```groovy
 logDependencies('stream:myStream@\\myVob', 'e:/cc2git/log/dependencies.txt')
 ```
+
+## Picking branch names
+
+By default, the branch name commits are migrated to is that of the stream you're migrating from.
+You can define a custom branch name in the stream context.
+
+`branch(String name)`
+
+```groovy
+stream('foo@\bar') {
+    branch 'master'
+    migrationSteps {
+        // ...
+    }
+}
+```

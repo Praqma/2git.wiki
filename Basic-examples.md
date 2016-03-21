@@ -31,6 +31,8 @@ migrate {
 
 ## Cookie cutter migration
 
+A simple migration script showing off what can be done.
+
 ```groovy
 def componentName = '_Client@\\2Cool_PVOB' 
 def streamName = 'Client_migr@\\2Cool_PVOB'

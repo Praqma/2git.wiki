@@ -29,17 +29,3 @@ This way you 'port' your baselines over to Git as commits.
 Execute `Run.groovy` and supply your cc2git dsl script as its first parameter.
 
 ex.: `groovy Run.groovy myScript.groovy`
-
-### Arguments
-
-Both positional or named arguments can be passed into the script.
-
-`groovy Run.groovy myDslScript.groovy myArgument`
-```groovy
-println args[1] // myArgument
-```
-
-`groovy Run.groovy myDslScript.groovy foo="bar and baz"`
-```groovy
-println foo     // bar and baz
-```

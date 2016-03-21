@@ -74,7 +74,7 @@ migrate{
                     }                    
                     filter {
                         criteria {
-                            promotionLevels 'INITIAL'
+                            promotionLevels 'TESTED', 'RELEASED'
                         }
                         extractions {
                             baselineProperty([level: 'promotionLevel'])

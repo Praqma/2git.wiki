@@ -38,9 +38,9 @@ migrate{
                         baselineProperty([name: 'shortname', fqname: 'fqname'])
                     }
                     actions {
-			git 'add .'
-			git 'commit -m"$name"'
-			git 'notes add -m"$fqname" HEAD' 
+                        git 'add .'
+                        git 'commit -m"$name"'
+                        git 'notes add -m"$fqname" HEAD' 
                     }                    
     		    filter {
                         criteria {

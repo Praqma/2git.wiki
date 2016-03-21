@@ -1,4 +1,4 @@
-* **[[cc2git|Home]]**
+* **[[Home|Home]]**
   * [[Getting started|Getting started]]
 * **Examples**
   * [[Basic|Basic examples]]

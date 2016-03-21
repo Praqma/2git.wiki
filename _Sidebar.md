@@ -4,7 +4,7 @@
   * [[Basic|Basic examples]]
   * [[Advanced|Advanced examples]]
 * **Features**
-  * Migration options
+  * [[Migration options|Migration options]]
     * [[Git|Git options]]
     * [[ClearCase|ClearCase options]]
   * Filters

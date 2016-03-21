@@ -1,4 +1,4 @@
-# Welcome to the cc2git wiki!
+# cc2git
 
 cc2git is a Groovy DSL used to migrate from ClearCase UCM to Git.
 
@@ -17,7 +17,7 @@ Then we follow a rather simple workflow of:
 
 This way you 'port' your baselines over to Git as commits.
 
-#### Mapping table
+## Mapping table
 
 | CCUCM         |   | Git        	|
 |:-------------:|:-:|:-------------:|

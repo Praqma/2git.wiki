@@ -31,8 +31,8 @@ migrate{
             migrationSteps {
                 filter {
                     criteria {
-			afterDate 'dd-MM-yyy', startDate
-			promotionLevels 'INITIAL'
+                        afterDate 'dd-MM-yyy', startDate
+                        promotionLevels 'INITIAL'
                     }
                     extractions {
                         baselineProperty([name: 'shortname', fqname: 'fqname'])
@@ -42,7 +42,7 @@ migrate{
                         git 'commit -m"$name"'
                         git 'notes add -m"$fqname" HEAD' 
                     }                    
-    		    filter {
+                    filter {
                         criteria {
                             promotionLevels 'INITIAL'
                         }

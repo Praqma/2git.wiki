@@ -38,3 +38,26 @@ stream('foo@\bar') {
     }
 }
 ```
+
+## Code execution before/after migrations
+
+There's a number of ways to go about executing code before or after migrations.
+You can either simply put code before or after migrate blocks, or make use of the `before` and `after` closures in the migrate block.
+
+```groovy
+println "Before!"
+migrate {
+    //...
+}
+println "After!"
+```
+```groovy
+migrate {
+    before {
+        println "Before!"
+    }
+    after {
+        println "After!"
+    }
+}
+```

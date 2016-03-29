@@ -23,9 +23,9 @@ Useful for managing dependencies during your migration.
 logDependencies('stream:myStream@\\myVob', 'e:/cc2git/log/dependencies.txt')
 ```
 
-## Picking branch names
+## Changing the default branch name
 
-By default, the branch name commits are migrated to is that of the stream you're migrating from.
+By default, commits are migrated to a branch which shares the name of the stream you're migrating from.
 You can define a custom branch name in the stream context.
 
 `branch(String name)`

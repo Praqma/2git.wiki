@@ -1,6 +1,7 @@
 ## Script arguments
 
 Both positional or named arguments can be passed into the script.
+Positional arguments are accessible through the 'args' variable while the named arguments will be available as regular variables.
 
 `groovy Run.groovy myDslScript.groovy myArgument`
 ```groovy
@@ -14,8 +15,8 @@ println foo     // bar and baz
 
 ## Output read-only/modifiable component baselines
 
-Call from script root to output read-only/modifiable component baselines to a logfile.
-Useful for managing dependencies during your migration.
+Call logDependencies from the script root to output read-only/modifiable foundation baselines to a log file.
+This is mostly used for helping you manage dependencies during your migration.
 
 `logDependencies(String fullyQualifiedStreamName, String logFileName)`
 

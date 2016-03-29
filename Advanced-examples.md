@@ -14,21 +14,21 @@ def gitTree = 'home/me/migration/tree'
 migrate{
     component('comp@\\vob') {
         migrationOptions {
-           dir gitRepo
-           workTree gitTree
+            dir gitRepo
+            workTree gitTree
         }
         stream('stream@\\vob') {
             migrationSteps {
                 filter {
                     criteria {
                         def lastBaselineName = "git --git-dir $gitRepo notes show HEAD".execute().text
-			if(lastBaselineName){
-			    println "Picking up migration from $lastBaselineName."
-			    afterBaseline lastBaselineName
-			} else {
-			    println "No previous baseline found."
+                        if(lastBaselineName){
+                            println "Picking up migration from $lastBaselineName."
+                            afterBaseline lastBaselineName
+                        } else {
+                            println "No previous baseline found."
                             afterDate 'dd-MM-yyy', '15-03-2015'
-			}
+                        }
                     }
                     extractions {
                         baselineProperty([name: 'shortname', fqname: 'fqname'])
@@ -36,7 +36,7 @@ migrate{
                     actions {
                         git 'add .'
                         git 'commit -m"$name"'
-                        git 'notes add -m"$fqname" HEAD' 
+                        git 'notes add -m"$fqname" HEAD'
                     }
                 }
             }

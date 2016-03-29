@@ -5,14 +5,14 @@ Useful when keeping both VCS's alive during a bigger migration project.
 
 ```groovy
 migrate{
-    component('foo@\bar') {
+    component('foo@\\bar') {
         migrationOptions {
             git {
                 dir '/home/me/migration/.git'
                 workTree '/home/me/migration/tree'
             }
         }
-        stream('baz@\bar') {
+        stream('baz@\\bar') {
             migrationSteps {
                 filter {
                     criteria {
@@ -50,8 +50,8 @@ Tag all baselines with their promotion level.
 
 ```groovy
 migrate{
-    component('foo@\bar') {
-        stream('baz@\bar') {
+    component('foo@\\bar') {
+        stream('baz@\\bar') {
             migrationSteps {
                 filter {
                     criteria {

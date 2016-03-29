@@ -1,22 +1,34 @@
 ## Continuous migration
 
-Commit baselines from where you last left off.
-Useful when keeping both VCS's alive during a bigger migration project.
+The following setup allows you to migrate baselines starting from where you last left off.
+This is useful when you plan on keeping both VCS's alive during a bigger migration project.
+
+We do this by adding the baseline selector as a note to the git commit.
+Whenever a migration starts, we grab that selector and only migrate baselines that are newer than that baseline.
+Note that this approach assumes a read-only git repository.
 
 ```groovy
+def gitRepo = 'home/me/migration/.git'
+def gitTree = 'home/me/migration/tree'
+
 migrate{
-    component('foo@\\bar') {
+    component('comp@\\vob') {
         migrationOptions {
-            git {
-                dir '/home/me/migration/.git'
-                workTree '/home/me/migration/tree'
-            }
+           dir gitRepo
+           workTree gitTree
         }
-        stream('baz@\\bar') {
+        stream('stream@\\vob') {
             migrationSteps {
                 filter {
                     criteria {
-                        promotionLevels 'RELEASED'
+                        def lastBaselineName = "git --git-dir $gitRepo notes show HEAD".execute().text
+			if(lastBaselineName){
+			    println "Picking up migration from $lastBaselineName."
+			    afterBaseline lastBaselineName
+			} else {
+			    println "No previous baseline found."
+                            afterDate 'dd-MM-yyy', '15-03-2015'
+			}
                     }
                     extractions {
                         baselineProperty([name: 'shortname', fqname: 'fqname'])
@@ -30,17 +42,6 @@ migrate{
             }
         }
     }
-}
-```
-
-In the above example we add the fully qualified baseline name as a note to the commit.
-After an initial migration, we can pick up the migration from where it last left off with a new criteria:
-
-```groovy
-criteria {
-    def lastBaselineName = "git --git-dir $gitWorkTree notes show HEAD".execute().text
-    afterBaseline lastBaselineName
-    promotionLevels 'TESTED', 'RELEASED'
 }
 ```
 

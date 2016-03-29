@@ -5,8 +5,8 @@ This basic script will make commits for all the baselines made since 2015 starte
 ```groovy
 migrate {
     // The component/stream to get our baselines from
-    component('_Client@\\2Cool') {
-        stream('Client_Int@\\2Cool') {
+    component('foo@\\bar') {
+        stream('baz@\\bar') {
             migrationSteps {
                 filter {
                     // The criteria for selecting our baselines
@@ -34,8 +34,8 @@ migrate {
 A simple migration script showing off what can be done.
 
 ```groovy
-def componentName = '_Client@\\2Cool_PVOB' 
-def streamName = 'Client_migr@\\2Cool_PVOB'
+def componentName = 'foo@\\bar' 
+def streamName = 'baz@\\bar'
 def startDate = '31-05-2015'
 def gitDir = "e:/cc2git/$componentName/.git"
 def gitWorkTree = "e:/cc2git/$componentName/tree"

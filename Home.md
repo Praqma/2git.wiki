@@ -20,6 +20,6 @@ This way you 'port' your baselines over to Git as commits.
 
 | CCUCM         |   | Git        	|
 |:-------------:|:-:|:-------------:|
-| Component 	|-> | Repository 	|
-| Stream    	|-> | Branch     	|
-| Baseline  	|-> | Commit      	|
+| Component 	| > | Repository 	|
+| Stream    	| > | Branch     	|
+| Baseline  	| > | Commit      	|

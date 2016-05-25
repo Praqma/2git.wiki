@@ -1,3 +1,5 @@
-This wiki contains detailed documentation and examples on working with the 2git project.
+# WARNING
+This wiki currently contains detailed documentation for cc2git, 2git's deprecated form.
+The documentation is currently being updated and moved to [2git.io](http://www.2git.io/) as part of [issue 67](https://github.com/Praqma/2git/issues/67).
 
-For a light-weight introduction to the project, please refer to [2git.io](http://www.2git.io/)
+For more information, please see [2git.io](http://www.2git.io/)

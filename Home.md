@@ -1,3 +1,2 @@
-# WARNING
-This wiki contains documentation on cc2git, 2git's deprecated form.
-For up-to-date information on 2git, please visit [2git.io](http://www.2git.io/).
+### This isn't the documentation you're looking for
+For documentation on 2git, please visit [2git.io](http://www.2git.io/).
